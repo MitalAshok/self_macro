@@ -233,7 +233,7 @@ it can't be smuggled out further)
 
 Whether or not anonymous union types exist doesn't seem entirely clear. The standard says
 the names of members exist solely in the scope of the enclosing type, so it might be that it declares a type with
-no members (which is a confusing defintion), or that no type exists and `this` should refer to
+no members (which is a confusing definition), or that no type exists and `this` should refer to
 the enclosing type (which is how MSVC implements anonymous unions).
 
 ---
